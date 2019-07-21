@@ -8,7 +8,7 @@
 - beatoraja 폴더에 `beatoraja.jar` 파일이 없다면, 아마 프로그램 본체가 아니라 소스 코드를 다운로드한 걸 겁니다.
 
 #### 3. beatoraja 실행
-- `beatoraja-config.bat`를 켜서 beatoraja를 실행하세요. beatoraja.jar를 직접 실행하지 마시구요. 바로가기를 만들고 싶다면 `beatoraja-config.bat`를 가리키게 하세요.
+- **`beatoraja-config.bat`를 켜서 beatoraja를 실행하세요.** beatoraja.jar를 직접 실행하지 마시구요. 바로가기를 만들고 싶다면 `beatoraja-config.bat`를 가리키게 하세요.
 - 맥/리눅스에서는 `beatoraja-config.command` 를 켜면 됩니다.
 
 ### 로케일 관련: 플레이 전에 반드시 읽어주세요
