@@ -64,8 +64,8 @@ UTF-8로 변경한 후 스킨 로딩 과정에서 게임이 뻗는다면, 기본
 
 `Play Option`에 있는 것들은 대부분 게임 내에서 수정 가능합니다.
 
-[LITONE5](https://desout2.000webhostapp.com/litone5-beatoraja/), LITONE6(WIP) 나 [Brook](https://twitter.com/isocosa/status/1084583459266412544)과 같은 스킨을 적용하는 것도 추천합니다. 기본 스킨은 좀 구리거든요. `Skin` 탭에서 스킨을 고를 수 있습니다.
->역주: LITONE5를 사용하실 경우 95jack님의 [한글화 스킨](https://1drv.ms/u/s!AkXIRdDpcRM1wDAbZWdq95DotWPf)을 덮어씌울 수 있기 때문에 이쪽을 추천합니다.
+[LITONE5](https://desout2.000webhostapp.com/litone5-beatoraja/), LITONE6(WIP) 나 [Brook](https://twitter.com/isocosa/status/1084583459266412544)과 같은 스킨을 적용하는 것도 추천합니다. ~~기본 스킨은 좀 구리거든요.~~ 0.8.0에서 훌륭한 modernchic 스킨이 기본값이 되었습니다! `Skin` 탭에서 스킨을 고를 수 있습니다.
+>역주: [LITONE5](https://desout2.000webhostapp.com/litone5-beatoraja/)를 사용하실 경우 95jack님의 [한글화 스킨](https://1drv.ms/u/s!AkXIRdDpcRM1wDAbZWdq95DotWPf)을 덮어씌울 수 있기 때문에 이쪽을 추천합니다.
 
 2P에서 플레이할 경우(턴테이블이 우측) 스킨 세팅에서 2P로 변경 가능합니다.
 
